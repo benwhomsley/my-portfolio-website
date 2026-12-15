@@ -81,20 +81,10 @@ export default function Home() {
           Smaller builds outside of client work, used to explore ideas and
           keep hands-on with new tech.
         </p>
-        <div className="grid grid-cols-5 gap-6">
-          {sideProjects.map((project, index) => {
-            const spanClassName =
-              index + 1 === 2 || (index + 1) % 3 === 0
-                ? "sm:col-span-2"
-                : "sm:col-span-3";
-            return (
-              <ProjectCard
-                key={index}
-                project={project}
-                spanClassName={spanClassName}
-              />
-            );
-          })}
+        <div className="flex flex-col">
+          {sideProjects.map((project, index) => (
+            <ProjectCard key={index} project={project} />
+          ))}
         </div>
       </section>
     );

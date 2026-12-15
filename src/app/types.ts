@@ -8,6 +8,7 @@ export type ProjectBase = {
 
 export type SideProject = ProjectBase & {
   category: "side"
+  cta: string
 }
 
 export type CaseStudyProject = ProjectBase & {

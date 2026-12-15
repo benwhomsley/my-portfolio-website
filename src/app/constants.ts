@@ -66,6 +66,16 @@ export const projects: Project[] = [
     image: "/images/projects/townle-map.png",
     icon: "/images/projects/icons/townle.ico",
     category: "side",
+    cta: "Play Townle",
+  },
+  {
+    label: "Peekers",
+    title: "A daily logic puzzle made of paper",
+    url: "https://peekers.whomsley.dev/",
+    image: "/images/projects/peekers.png",
+    icon: "/images/projects/icons/peekers.svg",
+    category: "side",
+    cta: "Play Peekers",
   },
   {
     label: "Blightward",
@@ -74,6 +84,7 @@ export const projects: Project[] = [
     image: "/images/projects/blightward.png",
     icon: "/images/projects/icons/blightward.png",
     category: "side",
+    cta: "Play Blightward",
   },
   {
     label: "Drone photography",
@@ -82,6 +93,7 @@ export const projects: Project[] = [
     image: "/images/projects/drone.png",
     icon: "/images/projects/icons/drone.png",
     category: "side",
+    cta: "Visit Moody Moose Media",
   },
   {
     label: "Wordle Unlimited",
@@ -90,6 +102,7 @@ export const projects: Project[] = [
     image: "/images/projects/wordle.png",
     icon: "/images/projects/icons/default.ico",
     category: "side",
+    cta: "Play Wordle Unlimited",
   },
   {
     label: "Othello",
@@ -98,6 +111,7 @@ export const projects: Project[] = [
     image: "/images/projects/othello.png",
     icon: "/images/projects/icons/default.ico",
     category: "side",
+    cta: "Play Othello",
   },
   {
     label: "Beep Creative",
@@ -106,6 +120,7 @@ export const projects: Project[] = [
     image: "/images/projects/beep.png",
     icon: "/images/projects/icons/beep.ico",
     category: "side",
+    cta: "Visit Beep Creative",
   },
 ];
 
