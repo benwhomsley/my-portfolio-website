@@ -60,6 +60,22 @@ export const projects: Project[] = [
     tech: ["Angular", "Ionic", "SASS", "UX Research"],
   },
   {
+    label: "Townle",
+    title: "A map game: guess the mystery UK town",
+    url: "https://townle.whomsley.dev/",
+    image: "/images/projects/townle-map.png",
+    icon: "/images/projects/icons/townle.ico",
+    category: "side",
+  },
+  {
+    label: "Blightward",
+    title: "A deckbuilding tower defence game",
+    url: "https://blightward.whomsley.dev/",
+    image: "/images/projects/blightward.png",
+    icon: "/images/projects/icons/blightward.png",
+    category: "side",
+  },
+  {
     label: "Drone photography",
     title: "A media companies brochure site",
     url: "https://moodymoosemedia.com/",
