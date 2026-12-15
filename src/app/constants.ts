@@ -63,7 +63,7 @@ export const projects: Project[] = [
     label: "Townle",
     title: "A map game: guess the mystery UK town",
     url: "https://townle.whomsley.dev/",
-    image: "/images/projects/townle-map.png",
+    image: "/images/projects/townle-guesses.png",
     icon: "/images/projects/icons/townle.ico",
     category: "side",
     cta: "Play Townle",

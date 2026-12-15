@@ -4,12 +4,12 @@ import { SideProject } from "../../types";
 
 export const ProjectCard = ({ project }: { project: SideProject }) => {
   return (
-    <div className="flex flex-col sm:flex-row sm:items-center gap-6 sm:gap-10 py-8 border-b border-gray-800 last:border-b-0">
-      <div className="relative w-full sm:w-[280px] shrink-0 aspect-[4/3] rounded-lg overflow-hidden">
+    <div className="flex flex-col sm:flex-row sm:items-start gap-6 sm:gap-8 py-8 border-b border-gray-800 last:border-b-0">
+      <div className="relative w-full sm:w-[240px] shrink-0 aspect-[4/3] rounded-lg overflow-hidden">
         <Image
           src={project.image}
           fill
-          sizes="(min-width: 640px) 280px, 100vw"
+          sizes="(min-width: 640px) 240px, 100vw"
           className="object-cover"
           alt={`Screenshot of the ${project.label} website`}
         />
